@@ -11,7 +11,7 @@ This is your central resource for everything related to creating custom screen s
     Instructions for the manual installation of screen savers for end users.
 
 *   [3. Template Keynote](https://github.com/GetInfo-ACN/MacSaverBuilder/wiki/3.-Template-Keynote)  
-    Pre-designed Keynote templates (`.key` files for video and thumbnail) to assist in creating precise thumbnails and videos for screen savers.
+    Pre-designed Keynote templates to assist in creating precise thumbnails and videos for screen savers.
 
 *   [4. Troubleshooting and Support](https://github.com/GetInfo-ACN/MacSaverBuilder/wiki/4.-Troubleshooting-and-Support)  
     Tips for resolving issues or unexpected behaviors related to the Mac Saver Builder app and `.saver` outputs.
