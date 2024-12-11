@@ -1,6 +1,6 @@
 ## Documentation
 
-!\[App Banner\](https://raw.githubusercontent.com/GetInfo-ACN/MacSaverBuilder/main/Screenshots/App_Banner.png)
+![App Banner](https://raw.githubusercontent.com/GetInfo-ACN/MacSaverBuilder/main/Screenshots/App_Banner.png)
 
 Welcome to the **Mac Saver Builder** wiki!
 
