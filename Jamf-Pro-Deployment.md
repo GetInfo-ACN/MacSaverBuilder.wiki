@@ -1,5 +1,8 @@
 The distribution process with Jamf Pro can be planned as follows. However, it is important to note that the .saver files created with the Mac Saver Builder application are unsigned. This may be detected by Apple's Gatekeeper security system as untrusted content. If you do not have a personal or enterprise developer signature, additional steps may be required during the distribution process.
 
+**Note:** This distribution model can be applied similarly with other MDM solutions. You can customize the steps based on your corporate requirements.
+
+
 ## **Packaging with Composer.app**
 
 To distribute a .saver file to managed Macs, you can use Composer to create a .pkg package:
@@ -29,6 +32,7 @@ sudo chmod -R 755 /Library/Screen\ Savers/MyScreenSaver.saver
 
 **Note**: If you want to distribute the package during Prestage Enrollment, you need to sign the .pkg file created by Composer with your Jamf Pro CA.
 
+
 ## **Uploading the Package to Jamf Pro**
 
 *   **Log in to Jamf Pro Admin Panel**  
@@ -39,6 +43,7 @@ sudo chmod -R 755 /Library/Screen\ Savers/MyScreenSaver.saver
 
 *   **Prepare for Distribution via Policies**  
     After uploading, click **Save**. The package is now ready for distribution via Policies.
+
 
 ## **Distribute the Package via Policies**
 
@@ -64,6 +69,7 @@ xattr -r -d com.apple.quarantine /Library/Screen\ Savers/My\ Screen\ Saver.saver
 
 *   **Distribute the Policy**  
     Define the target computer groups using the **Scope** option and distribute the policy.
+
 
 ## **Configuration Profiles for Setup**
 
@@ -104,6 +110,4 @@ To set the distributed .saver file as the default screensaver, you can create a 
     Define the target groups using the **Scope** option and deploy the profile.
 
 
-**Note:**
 
-This distribution model can be applied similarly with other MDM solutions. You can customize the steps based on your corporate requirements.
